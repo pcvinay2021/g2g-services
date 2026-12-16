@@ -50,7 +50,7 @@
 
     box-shadow:0 20px 45px rgba(0,0,0,.15);
 
-    border-color:#00C4B3;
+    border-color:#FF861C;
 
 }
 
@@ -68,7 +68,7 @@
 
     height:5px;
 
-    background:linear-gradient(90deg,#00C4B3,#FFD166);
+    background:linear-gradient(90deg,#FF861C,#FFD166);
 
 }
 
@@ -90,7 +90,7 @@
 
     align-items:center;
 
-    background:linear-gradient(135deg,#00C4B3,#0B5F75);
+    background:linear-gradient(135deg,#FF861C,#1B4098);
 
     color:#fff;
 
@@ -136,7 +136,7 @@
 
     border-radius:40px;
 
-    background:#00C4B3;
+    background:#FF861C;
 
     color:#fff;
 

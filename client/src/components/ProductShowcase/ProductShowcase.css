@@ -7,7 +7,7 @@
   padding: 28px 0 32px;
   background: #ffffff;
   overflow: hidden;
-  border-bottom: 1px solid #dfe9eb;
+  border-bottom: 1px solid #DEE2EB;
 }
 
 
@@ -28,20 +28,20 @@
 }
 
 .g2g-showcase-heading span {
-  color: #00a99d;
+  color: #FF7701;
   font-size: 13px;
   font-weight: 800;
   letter-spacing: 1.8px;
 }
 
 .g2g-showcase-heading strong {
-  color: #536a70;
+  color: #4D5976;
   font-size: 16px;
   font-weight: 600;
 }
 
 .g2g-showcase-heading strong b {
-  color: #063846;
+  color: #0D204D;
   font-weight: 800;
 }
 
@@ -100,9 +100,9 @@
 
   padding: 14px 22px;
 
-  background: #f6fafb;
+  background: #F7F8FA;
 
-  border: 1px solid #d6e4e7;
+  border: 1px solid #D6DBE7;
 
   border-radius: 7px;
 
@@ -117,10 +117,10 @@
 .g2g-showcase-card:hover {
   background: #ffffff;
 
-  border-color: #8fcfc9;
+  border-color: #97A5C7;
 
   box-shadow:
-    0 10px 30px rgba(6, 56, 70, 0.10);
+    0 10px 30px rgba(13, 32, 77, 0.10);
 }
 
 
@@ -165,7 +165,7 @@
 }
 
 .g2g-showcase-info small {
-  color: #00a99d;
+  color: #FF7701;
 
   font-size: 12px;
 
@@ -177,7 +177,7 @@
 }
 
 .g2g-showcase-info span {
-  color: #063846;
+  color: #0D204D;
 
   font-size: 18px;
 

@@ -124,7 +124,7 @@ function SEO() {
       "index, follow, max-image-preview:large"
     );
 
-    setMeta("theme-color", "#052B35");
+    setMeta("theme-color", "#0A193A");
 
     // Open Graph
     setProperty("og:type", "website");

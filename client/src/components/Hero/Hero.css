@@ -8,7 +8,7 @@
   display: flex;
   align-items: center;
   overflow: hidden;
-  background: #f4f8f9;
+  background: #F4F6F9;
 }
 
 .g2g-hero::after {
@@ -19,7 +19,7 @@
   width: 520px;
   height: 520px;
   border-radius: 50%;
-  border: 1px solid rgba(0, 196, 179, 0.18);
+  border: 1px solid rgba(255, 134, 28, 0.18);
 }
 
 .g2g-hero-container {
@@ -45,7 +45,7 @@
 
   margin-bottom: 18px;
 
-  color: #00a99d;
+  color: #FF7701;
 
   font-size: 13px;
   font-weight: 800;
@@ -57,7 +57,7 @@
 .g2g-hero-content h1 {
   margin: 0;
 
-  color: #062f3d;
+  color: #0C1C43;
 
   font-size: clamp(42px, 5vw, 64px);
 
@@ -69,7 +69,7 @@
 }
 
 .g2g-hero-content h1 span {
-  color: #00a99d;
+  color: #FF7701;
 }
 
 .g2g-hero-content p {
@@ -77,7 +77,7 @@
 
   margin: 24px 0 30px;
 
-  color: #52666d;
+  color: #4D5872;
 
   font-size: 16px;
 
@@ -111,26 +111,26 @@
 }
 
 .g2g-hero-primary {
-  background: #00b8aa;
+  background: #FF7F10;
   color: #ffffff;
 }
 
 .g2g-hero-primary:hover {
-  background: #008f87;
+  background: #E66B00;
   transform: translateY(-2px);
 }
 
 .g2g-hero-secondary {
-  border: 1px solid #c9d9dc;
+  border: 1px solid #C7CEDE;
 
   background: #ffffff;
 
-  color: #063846;
+  color: #0D204D;
 }
 
 .g2g-hero-secondary:hover {
-  border-color: #00b8aa;
-  color: #008f87;
+  border-color: #FF7F10;
+  color: #E66B00;
 }
 
 
@@ -157,11 +157,11 @@
 
   overflow: hidden;
 
-  background: #062b3a;
+  background: #0C1B40;
 
   border-radius: 4px;
 
-  box-shadow: 0 25px 60px rgba(6, 47, 61, 0.18);
+  box-shadow: 0 25px 60px rgba(12, 28, 67, 0.18);
 }
 
 .g2g-hero-panel::before {
@@ -177,7 +177,7 @@
 
   border-radius: 50%;
 
-  border: 1px solid rgba(0, 196, 179, 0.35);
+  border: 1px solid rgba(255, 134, 28, 0.35);
 }
 
 .g2g-hero-panel::after {
@@ -204,7 +204,7 @@
 }
 
 .g2g-hero-panel-content small {
-  color: #00c4b3;
+  color: #FF861C;
 
   font-size: 12px;
   font-weight: 800;
@@ -228,7 +228,7 @@
 
   margin: 0;
 
-  color: #b8c9ce;
+  color: #B4BDD2;
 
   font-size: 13px;
 
@@ -255,11 +255,11 @@
 .g2g-hero-point {
   padding: 13px;
 
-  border-left: 2px solid #00c4b3;
+  border-left: 2px solid #FF861C;
 
   background: rgba(255, 255, 255, 0.05);
 
-  color: #d5e2e5;
+  color: #D4DAE6;
 
   font-size: 12px;
 }

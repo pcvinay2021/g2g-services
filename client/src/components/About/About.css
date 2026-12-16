@@ -38,7 +38,7 @@ bottom:-30px;
 
 right:-20px;
 
-background:#009999;
+background:#F07000;
 
 color:white;
 
@@ -62,9 +62,9 @@ font-size:42px;
 
 display:inline-block;
 
-background:#E8FAFA;
+background:#ECEFF6;
 
-color:#009999;
+color:#F07000;
 
 padding:8px 18px;
 
@@ -80,7 +80,7 @@ margin-bottom:20px;
 
 font-size:42px;
 
-color:#003B49;
+color:#091D4E;
 
 margin-bottom:25px;
 
@@ -110,7 +110,7 @@ margin-bottom:35px;
 
 .feature-card{
 
-background:#F7FAFB;
+background:#F7F8FB;
 
 padding:18px;
 
@@ -124,7 +124,7 @@ transition:.3s;
 
 .feature-card:hover{
 
-background:#009999;
+background:#F07000;
 
 color:white;
 
@@ -136,7 +136,7 @@ transform:translateY(-5px);
 
 padding:15px 35px;
 
-background:#009999;
+background:#F07000;
 
 border:none;
 
@@ -154,7 +154,7 @@ transition:.3s;
 
 .about-btn:hover{
 
-background:#006d6d;
+background:#0C2A6E;
 
 }
 

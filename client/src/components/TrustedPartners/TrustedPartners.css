@@ -5,7 +5,7 @@
 
 .partner-title{
     text-align:center;
-    color:#003B49;
+    color:#091D4E;
     font-size:18px;
     font-weight:600;
     margin-bottom:40px;
@@ -23,17 +23,17 @@
     display:flex;
     justify-content:center;
     align-items:center;
-    background:#F7F9FA;
+    background:#F7F8FA;
     border-radius:12px;
     font-size:20px;
     font-weight:600;
-    color:#003B49;
+    color:#091D4E;
     transition:.35s;
     border:1px solid #E5E7EB;
 }
 
 .partner-card:hover{
-    background:#009999;
+    background:#F07000;
     color:#fff;
     transform:translateY(-8px);
 }

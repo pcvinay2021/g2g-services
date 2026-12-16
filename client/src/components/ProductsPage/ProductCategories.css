@@ -48,7 +48,7 @@
 
     transform:translateY(-12px);
 
-    border-top:5px solid #00C4B3;
+    border-top:5px solid #FF861C;
 
     box-shadow:0 20px 50px rgba(0,0,0,.15);
 
@@ -101,7 +101,7 @@
 
     align-items:center;
 
-    background:linear-gradient(135deg,#00C4B3,#0B5F75);
+    background:linear-gradient(135deg,#FF861C,#1B4098);
 
     color:#fff;
 
@@ -147,7 +147,7 @@
 
     padding:14px 28px;
 
-    background:#00C4B3;
+    background:#FF861C;
 
     color:#fff;
 

@@ -14,7 +14,7 @@
     position:relative;
     overflow:hidden;
     padding:140px 0 120px;
-    background:linear-gradient(135deg,#0B2545,#0EA5A8);
+    background:linear-gradient(135deg,#0B2545,#FF7E0E);
     color:#fff;
     text-align:center;
 }
@@ -73,7 +73,7 @@
     margin:auto;
     line-height:2;
     font-size:19px;
-    color:#EAF8FF;
+    color:#F0F3F9;
 }
 
 /* ===========================================
@@ -106,7 +106,7 @@
     position:absolute;
     bottom:-25px;
     right:-20px;
-    background:linear-gradient(135deg,#0EA5A8,#0B2545);
+    background:linear-gradient(135deg,#FF7E0E,#0B2545);
     color:#fff;
     padding:25px;
     border-radius:20px;
@@ -121,7 +121,7 @@
 }
 
 .section-tag{
-    color:#0EA5A8;
+    color:#FF7E0E;
     font-weight:700;
     letter-spacing:2px;
 }
@@ -155,7 +155,7 @@
 }
 
 .overview-list div:hover{
-    background:#0EA5A8;
+    background:#FF7E0E;
     color:#fff;
     transform:translateY(-5px);
 }
@@ -172,8 +172,8 @@
 .section-title span{
     display:inline-block;
     padding:10px 22px;
-    background:#DFF9FB;
-    color:#0EA5A8;
+    background:#E5EAF5;
+    color:#FF7E0E;
     border-radius:40px;
     font-weight:700;
 }
@@ -210,14 +210,14 @@
     background:#fff;
     border-radius:20px;
     padding:45px 35px;
-    border-top:5px solid #0EA5A8;
+    border-top:5px solid #FF7E0E;
     box-shadow:0 15px 35px rgba(0,0,0,.08);
     text-align:center;
     transition:.4s;
 }
 
 .mission-card:hover{
-    background:linear-gradient(135deg,#0B2545,#0EA5A8);
+    background:linear-gradient(135deg,#0B2545,#FF7E0E);
     transform:translateY(-12px);
 }
 
@@ -231,7 +231,7 @@
     height:90px;
     margin:auto;
     border-radius:50%;
-    background:#0EA5A8;
+    background:#FF7E0E;
     display:flex;
     justify-content:center;
     align-items:center;
@@ -261,7 +261,7 @@
 
 .timeline-section{
     padding:110px 0;
-    background:linear-gradient(180deg,#F8FBFF,#EEF9FC);
+    background:linear-gradient(180deg,#F8FBFF,#F1F3F9);
 }
 
 .timeline{
@@ -277,7 +277,7 @@
     top:0;
     width:5px;
     height:100%;
-    background:linear-gradient(#0EA5A8,#0B2545);
+    background:linear-gradient(#FF7E0E,#0B2545);
     transform:translateX(-50%);
     border-radius:10px;
 }
@@ -320,7 +320,7 @@
 
 .content:hover{
     transform:translateY(-8px);
-    box-shadow:0 20px 45px rgba(14,165,168,.25);
+    box-shadow:0 20px 45px rgba(255, 126, 14,.25);
 }
 
 .content h3{
@@ -444,7 +444,7 @@ html{
     width:280px;
     height:280px;
     border-radius:50%;
-    background:rgba(14,165,168,.06);
+    background:rgba(255, 126, 14,.06);
     top:-120px;
     right:-120px;
 }
@@ -504,7 +504,7 @@ html{
 
     margin-top:35px;
 
-    background:linear-gradient(135deg,#0EA5A8,#0B2545);
+    background:linear-gradient(135deg,#FF7E0E,#0B2545);
 
     color:#fff;
 
@@ -562,7 +562,7 @@ html{
 
 ::-webkit-scrollbar-thumb{
 
-    background:#0EA5A8;
+    background:#FF7E0E;
 
     border-radius:20px;
 
@@ -580,7 +580,7 @@ html{
 
 ::selection{
 
-    background:#0EA5A8;
+    background:#FF7E0E;
 
     color:#fff;
 

@@ -10,7 +10,7 @@
 }
 
 .section-tag{
-    color:#00b4b4;
+    color:#FF7D0C;
     font-weight:600;
     letter-spacing:1px;
 }
@@ -21,7 +21,7 @@
 }
 
 .why h2 span{
-    color:#00b4b4;
+    color:#FF7D0C;
 }
 
 .section-text{
@@ -55,7 +55,7 @@
     align-items:center;
     justify-content:center;
     border-radius:50%;
-    background:linear-gradient(135deg,#00b4b4,#0d5e77);
+    background:linear-gradient(135deg,#FF7D0C,#1B429C);
     color:#fff;
     font-size:28px;
     margin-bottom:20px;

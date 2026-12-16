@@ -14,10 +14,10 @@
 
   background: rgba(255, 255, 255, 0.97);
 
-  border-bottom: 1px solid #e4ecee;
+  border-bottom: 1px solid #E4E7EE;
 
   box-shadow:
-    0 3px 18px rgba(6, 56, 70, 0.06);
+    0 3px 18px rgba(13, 32, 77, 0.06);
 
   transition:
     transform 0.35s ease,
@@ -109,7 +109,7 @@
 .g2g-navbar-menu a {
   position: relative;
 
-  color: #304f58;
+  color: #303C58;
 
   text-decoration: none;
 
@@ -124,7 +124,7 @@
 }
 
 .g2g-navbar-menu a:hover {
-  color: #00a99d;
+  color: #FF7701;
 }
 
 
@@ -144,7 +144,7 @@
 
   height: 2px;
 
-  background: #00a99d;
+  background: #FF7701;
 
   transition:
     width 0.25s ease;
@@ -172,7 +172,7 @@
 
   padding: 0 17px;
 
-  background: #00a99d;
+  background: #FF7701;
 
   color: #ffffff;
 
@@ -192,7 +192,7 @@
 }
 
 .g2g-navbar-button:hover {
-  background: #008f86;
+  background: #E66B00;
 
   transform: translateY(-1px);
 }

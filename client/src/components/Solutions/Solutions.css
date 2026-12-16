@@ -35,7 +35,7 @@
 
   margin-bottom: 14px;
 
-  color: #00a99d;
+  color: #FF7701;
 
   font-size: 12px;
 
@@ -47,7 +47,7 @@
 .g2g-solutions-heading h2 {
   margin: 0;
 
-  color: #062f3d;
+  color: #0C1C43;
 
   font-size: clamp(34px, 4vw, 48px);
 
@@ -57,7 +57,7 @@
 }
 
 .g2g-solutions-heading h2 span {
-  color: #00a99d;
+  color: #FF7701;
 }
 
 .g2g-solutions-intro {
@@ -67,7 +67,7 @@
 .g2g-solutions-intro p {
   margin: 0 0 18px;
 
-  color: #63757b;
+  color: #5E6880;
 
   font-size: 14px;
 
@@ -75,7 +75,7 @@
 }
 
 .g2g-solutions-link {
-  color: #063846;
+  color: #0D204D;
 
   text-decoration: none;
 
@@ -87,7 +87,7 @@
 }
 
 .g2g-solutions-link:hover {
-  color: #00a99d;
+  color: #FF7701;
 }
 
 
@@ -101,8 +101,8 @@
   grid-template-columns:
     repeat(3, 1fr);
 
-  border-top: 1px solid #dce7e9;
-  border-left: 1px solid #dce7e9;
+  border-top: 1px solid #DBE0EA;
+  border-left: 1px solid #DBE0EA;
 }
 
 .g2g-solution-item {
@@ -114,8 +114,8 @@
 
   padding: 30px 28px;
 
-  border-right: 1px solid #dce7e9;
-  border-bottom: 1px solid #dce7e9;
+  border-right: 1px solid #DBE0EA;
+  border-bottom: 1px solid #DBE0EA;
 
   transition:
     background 0.25s ease,
@@ -123,7 +123,7 @@
 }
 
 .g2g-solution-item:hover {
-  background: #f5fafb;
+  background: #F6F7FA;
 }
 
 .g2g-solution-icon {
@@ -135,9 +135,9 @@
   align-items: center;
   justify-content: center;
 
-  background: #e8f7f6;
+  background: #EBEEF4;
 
-  color: #00a99d;
+  color: #FF7701;
 
   font-size: 17px;
 
@@ -147,7 +147,7 @@
 .g2g-solution-item h3 {
   margin: 1px 0 8px;
 
-  color: #073846;
+  color: #0E214D;
 
   font-size: 16px;
 
@@ -157,7 +157,7 @@
 .g2g-solution-item p {
   margin: 0;
 
-  color: #718187;
+  color: #6D768B;
 
   font-size: 12px;
 

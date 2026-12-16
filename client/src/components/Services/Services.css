@@ -16,7 +16,7 @@ margin-bottom:70px;
 
 .section-heading span{
 
-color:#009999;
+color:#F07000;
 
 font-weight:600;
 
@@ -30,7 +30,7 @@ font-size:45px;
 
 margin:20px 0;
 
-color:#003B49;
+color:#091D4E;
 
 }
 
@@ -76,7 +76,7 @@ border-top:5px solid transparent;
 
 transform:translateY(-12px);
 
-border-top:5px solid #009999;
+border-top:5px solid #F07000;
 
 }
 
@@ -92,7 +92,7 @@ justify-content:center;
 
 align-items:center;
 
-background:#009999;
+background:#F07000;
 
 color:white;
 
@@ -108,7 +108,7 @@ margin-bottom:25px;
 
 margin-bottom:18px;
 
-color:#003B49;
+color:#091D4E;
 
 }
 
@@ -128,7 +128,7 @@ background:none;
 
 border:none;
 
-color:#009999;
+color:#F07000;
 
 font-weight:600;
 

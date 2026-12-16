@@ -8,7 +8,7 @@
 
     padding:120px 0;
 
-    background:linear-gradient(135deg,#06253C,#0A6A88);
+    background:linear-gradient(135deg,#06253C,#1E47A7);
 
     overflow:hidden;
 
@@ -128,7 +128,7 @@
 
     line-height:34px;
 
-    color:#E7F5F6;
+    color:#EAEDF3;
 
     max-width:650px;
 
@@ -355,7 +355,7 @@
 
     background:#FFD166;
 
-    color:#052B35;
+    color:#0A193A;
 
 }
 
@@ -371,7 +371,7 @@
 
     border:none;
 
-    background:#00C4B3;
+    background:#FF861C;
 
     color:#fff;
 
@@ -381,7 +381,7 @@
 
 .consult-btn:hover{
 
-    background:#008E83;
+    background:#E56B00;
 
     transform:translateY(-3px);
 

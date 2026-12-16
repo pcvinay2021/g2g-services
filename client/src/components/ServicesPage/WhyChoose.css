@@ -28,9 +28,9 @@
 
     padding:8px 20px;
 
-    background:#E6FAF8;
+    background:#EAEEF6;
 
-    color:#00A8A8;
+    color:#FF7700;
 
     border-radius:30px;
 
@@ -110,7 +110,7 @@
 
     border-radius:50%;
 
-    background:linear-gradient(135deg,#00C4B3,#0B6A88);
+    background:linear-gradient(135deg,#FF861C,#1E47A8);
 
     display:flex;
 
@@ -150,7 +150,7 @@
 
 .experience-card{
 
-    background:linear-gradient(135deg,#0B2C4D,#00A8A8);
+    background:linear-gradient(135deg,#0B2C4D,#FF7700);
 
     color:#fff;
 
@@ -188,7 +188,7 @@
 
     line-height:30px;
 
-    color:#E8F7FA;
+    color:#ECEFF6;
 
 }
 
@@ -226,7 +226,7 @@
 
 .stats h2{
 
-    color:#00A8A8;
+    color:#FF7700;
 
     font-size:38px;
 

@@ -7,8 +7,8 @@
 
   background: #ffffff;
 
-  border-top: 1px solid #e1eaec;
-  border-bottom: 1px solid #e1eaec;
+  border-top: 1px solid #E0E4ED;
+  border-bottom: 1px solid #E0E4ED;
 }
 
 .g2g-brands-container {
@@ -34,7 +34,7 @@
 .g2g-brands-heading h2 {
   margin: 0;
 
-  color: #062f3d;
+  color: #0C1C43;
 
   font-size: clamp(32px, 4vw, 44px);
 
@@ -44,7 +44,7 @@
 }
 
 .g2g-brands-heading h2 span {
-  color: #00a99d;
+  color: #FF7701;
 }
 
 .g2g-brands-heading p {
@@ -52,7 +52,7 @@
 
   margin: 18px auto 0;
 
-  color: #718187;
+  color: #6D768B;
 
   font-size: 13px;
 
@@ -70,8 +70,8 @@
   grid-template-columns:
     repeat(4, 1fr);
 
-  border-top: 1px solid #dce7e9;
-  border-left: 1px solid #dce7e9;
+  border-top: 1px solid #DBE0EA;
+  border-left: 1px solid #DBE0EA;
 }
 
 .g2g-brand-item {
@@ -84,10 +84,10 @@
 
   padding: 20px;
 
-  border-right: 1px solid #dce7e9;
-  border-bottom: 1px solid #dce7e9;
+  border-right: 1px solid #DBE0EA;
+  border-bottom: 1px solid #DBE0EA;
 
-  color: #62767c;
+  color: #5D6881;
 
   font-size: 15px;
 
@@ -95,7 +95,7 @@
 
   letter-spacing: 0.8px;
 
-  background: #fafcfc;
+  background: #FAFBFC;
 
   transition:
     color 0.25s ease,
@@ -103,9 +103,9 @@
 }
 
 .g2g-brand-item:hover {
-  color: #00a99d;
+  color: #FF7701;
 
-  background: #f1f9f8;
+  background: #F2F4F7;
 }
 
 

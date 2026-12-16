@@ -34,7 +34,7 @@ box-shadow:0 15px 35px rgba(0,0,0,.18);
 
 .product-card h3{
 margin-bottom:15px;
-color:#003B49;
+color:#091D4E;
 }
 
 .product-card p{
@@ -50,7 +50,7 @@ background:linear-gradient(135deg,#2563EB,#60A5FA);
 }
 
 .green{
-background:linear-gradient(135deg,#10B981,#34D399);
+background:linear-gradient(135deg,#FF8821,#FF983D);
 }
 
 .orange{
@@ -66,5 +66,5 @@ background:linear-gradient(135deg,#8B5CF6,#C084FC);
 }
 
 .cyan{
-background:linear-gradient(135deg,#06B6D4,#67E8F9);
+background:linear-gradient(135deg,#FF9232,#FF983D);
 }

@@ -1,6 +1,6 @@
 .gallery-page {
-  background: #f6f9fa;
-  color: #063846;
+  background: #F6F7FA;
+  color: #0D204D;
 }
 
 .gallery-container {
@@ -10,7 +10,7 @@
 }
 
 .gallery-label {
-  color: #00a99d;
+  color: #FF7701;
   font-size: 12px;
   font-weight: 800;
   letter-spacing: 1.7px;
@@ -32,13 +32,13 @@
 
 .gallery-hero h1 span {
   display: block;
-  color: #00aaa0;
+  color: #FF7802;
 }
 
 .gallery-hero p {
   max-width: 600px;
   margin: 0;
-  color: #687d83;
+  color: #636E88;
   font-size: 16px;
   line-height: 1.7;
 }
@@ -63,7 +63,7 @@
 
 .gallery-heading p {
   max-width: 400px;
-  color: #6b8085;
+  color: #66718A;
   line-height: 1.7;
   font-size: 14px;
 }
@@ -79,21 +79,21 @@
 .gallery-card {
   overflow: hidden;
   background: white;
-  border: 1px solid #dce8ea;
+  border: 1px solid #DCE0EA;
   border-radius: 5px;
   transition: .25s;
 }
 
 .gallery-card:hover {
   transform: translateY(-5px);
-  box-shadow: 0 18px 40px rgba(6,56,70,.09);
+  box-shadow: 0 18px 40px rgba(13, 32, 77,.09);
 }
 
 .gallery-image {
   height: 245px;
   position: relative;
   overflow: hidden;
-  background: #eaf2f3;
+  background: #EAEDF3;
 }
 
 .gallery-image img {
@@ -108,8 +108,8 @@
   display: flex;
   align-items: center;
   justify-content: center;
-  background: #e7f0f1;
-  color: #7b9297;
+  background: #E7EAF1;
+  color: #75819D;
   font-size: 11px;
   font-weight: 800;
   letter-spacing: 1.5px;
@@ -127,7 +127,7 @@
 }
 
 .gallery-card-content span {
-  color: #00a99d;
+  color: #FF7701;
   font-size: 9px;
   font-weight: 800;
   letter-spacing: 1.2px;
@@ -140,14 +140,14 @@
 }
 
 .gallery-card-content svg {
-  color: #00a99d;
+  color: #FF7701;
 }
 
 /* CTA */
 
 .gallery-cta {
   padding: 65px 0;
-  background: #063846;
+  background: #0D204D;
 }
 
 .gallery-cta-inner {
@@ -158,7 +158,7 @@
 }
 
 .gallery-cta span {
-  color: #00c0b5;
+  color: #FF8418;
   font-size: 11px;
   font-weight: 800;
   letter-spacing: 1.5px;
@@ -176,7 +176,7 @@
   align-items: center;
   gap: 10px;
   padding: 14px 22px;
-  background: #00aaa0;
+  background: #FF7802;
   color: white;
   text-decoration: none;
   border-radius: 4px;

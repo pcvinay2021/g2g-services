@@ -44,7 +44,7 @@
 
     transform:translateY(-10px);
 
-    border-color:#00C4B3;
+    border-color:#FF861C;
 
     box-shadow:0 20px 50px rgba(0,0,0,.15);
 
@@ -62,7 +62,7 @@
 
     border-radius:50%;
 
-    background:linear-gradient(135deg,#00C4B3,#0B6A88);
+    background:linear-gradient(135deg,#FF861C,#1E47A8);
 
     color:#fff;
 

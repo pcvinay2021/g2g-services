@@ -62,7 +62,7 @@
 
     font-weight:700;
 
-    color:rgba(0,196,179,.15);
+    color:rgba(255, 134, 28,.15);
 
 }
 
@@ -76,7 +76,7 @@
 
     border-radius:50%;
 
-    background:linear-gradient(135deg,#00C4B3,#0B6A88);
+    background:linear-gradient(135deg,#FF861C,#1E47A8);
 
     display:flex;
 
@@ -134,7 +134,7 @@
 
     height:5px;
 
-    background:linear-gradient(90deg,#00C4B3,#FFD166);
+    background:linear-gradient(90deg,#FF861C,#FFD166);
 
 }
 

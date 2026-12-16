@@ -4,7 +4,7 @@
 
 .services-hero{
 
-    background:linear-gradient(135deg,#0B2C4D,#0E8AA7);
+    background:linear-gradient(135deg,#0B2C4D,#2354C5);
 
     color:#fff;
 
@@ -112,7 +112,7 @@
 
     line-height:36px;
 
-    color:#E8F7FA;
+    color:#ECEFF6;
 
     margin-bottom:45px;
 
@@ -138,7 +138,7 @@
 
     border-radius:50px;
 
-    background:#00C4B3;
+    background:#FF861C;
 
     color:#fff;
 
@@ -154,7 +154,7 @@
 
 .btn-primary:hover{
 
-    background:#009F92;
+    background:#F67300;
 
     transform:translateY(-5px);
 

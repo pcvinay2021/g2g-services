@@ -1,6 +1,6 @@
 .contact-page {
-  background: #f6f9fa;
-  color: #063846;
+  background: #F6F7FA;
+  color: #0D204D;
 }
 
 .contact-container {
@@ -10,7 +10,7 @@
 }
 
 .contact-label {
-  color: #00a99d;
+  color: #FF7701;
   font-size: 12px;
   font-weight: 800;
   letter-spacing: 1.7px;
@@ -39,12 +39,12 @@
 
 .contact-hero h1 span {
   display: block;
-  color: #00aaa0;
+  color: #FF7802;
 }
 
 .contact-hero p {
   max-width: 650px;
-  color: #687d83;
+  color: #636E88;
   font-size: 16px;
   line-height: 1.75;
 }
@@ -52,7 +52,7 @@
 .contact-hero-card {
   padding: 38px;
   min-height: 300px;
-  background: #063846;
+  background: #0D204D;
   border-radius: 5px;
   position: relative;
   overflow: hidden;
@@ -65,12 +65,12 @@
   height: 270px;
   right: -100px;
   top: -90px;
-  border: 1px solid rgba(0,190,180,.35);
+  border: 1px solid rgba(255, 131, 22,.35);
   border-radius: 50%;
 }
 
 .contact-hero-card > span {
-  color: #00c0b5;
+  color: #FF8418;
   font-size: 11px;
   font-weight: 800;
   letter-spacing: 1.6px;
@@ -84,7 +84,7 @@
 }
 
 .contact-hero-card p {
-  color: #bfd2d6;
+  color: #BBC4DA;
   font-size: 14px;
 }
 
@@ -96,7 +96,7 @@
   gap: 9px;
   margin-top: 20px;
   padding: 13px 19px;
-  background: #00aaa0;
+  background: #FF7802;
   color: white;
   text-decoration: none;
   border-radius: 4px;
@@ -128,15 +128,15 @@
 .contact-info-card {
   padding: 28px;
   background: white;
-  border: 1px solid #dce8ea;
+  border: 1px solid #DCE0EA;
   border-radius: 5px;
   transition: .25s;
 }
 
 .contact-info-card:hover {
   transform: translateY(-4px);
-  border-color: #9bd7d2;
-  box-shadow: 0 15px 35px rgba(6,56,70,.07);
+  border-color: #A4B1CE;
+  box-shadow: 0 15px 35px rgba(13, 32, 77,.07);
 }
 
 .contact-info-icon {
@@ -146,13 +146,13 @@
   align-items: center;
   justify-content: center;
   margin-bottom: 20px;
-  color: #00a99d;
-  background: #eaf8f7;
+  color: #FF7701;
+  background: #EDEFF5;
   border-radius: 4px;
 }
 
 .contact-info-card > span {
-  color: #00a99d;
+  color: #FF7701;
   font-size: 10px;
   font-weight: 800;
   letter-spacing: 1.4px;
@@ -167,7 +167,7 @@
   display: inline-flex;
   align-items: center;
   gap: 8px;
-  color: #00a99d;
+  color: #FF7701;
   text-decoration: none;
   font-size: 12px;
   font-weight: 800;
@@ -193,7 +193,7 @@
 }
 
 .contact-form-content p {
-  color: #687e83;
+  color: #636E88;
   line-height: 1.8;
   font-size: 15px;
 }
@@ -209,14 +209,14 @@
 }
 
 .contact-form-note span {
-  color: #6b8085;
+  color: #66718A;
   font-size: 13px;
 }
 
 .contact-form {
   padding: 30px;
-  background: #f6f9fa;
-  border: 1px solid #dce8ea;
+  background: #F6F7FA;
+  border: 1px solid #DCE0EA;
   border-radius: 5px;
 }
 
@@ -229,7 +229,7 @@
 .contact-form label {
   display: block;
   margin: 14px 0 7px;
-  color: #315760;
+  color: #33405E;
   font-size: 12px;
   font-weight: 800;
 }
@@ -241,10 +241,10 @@
   box-sizing: border-box;
   padding: 13px 14px;
   background: white;
-  border: 1px solid #d4e2e4;
+  border: 1px solid #D3D8E5;
   border-radius: 3px;
   outline: none;
-  color: #063846;
+  color: #0D204D;
   font-family: inherit;
   font-size: 13px;
 }
@@ -252,7 +252,7 @@
 .contact-form input:focus,
 .contact-form select:focus,
 .contact-form textarea:focus {
-  border-color: #00a99d;
+  border-color: #FF7701;
 }
 
 .contact-form textarea {
@@ -267,7 +267,7 @@
   padding: 14px 21px;
   border: 0;
   border-radius: 4px;
-  background: #00aaa0;
+  background: #FF7802;
   color: white;
   cursor: pointer;
   font-family: inherit;
@@ -276,14 +276,14 @@
 }
 
 .contact-form button:hover {
-  background: #008f87;
+  background: #E66B00;
 }
 
 /* BOTTOM */
 
 .contact-bottom {
   padding: 60px 0;
-  background: #063846;
+  background: #0D204D;
 }
 
 .contact-bottom-inner {
@@ -294,7 +294,7 @@
 }
 
 .contact-bottom span {
-  color: #00c0b5;
+  color: #FF8418;
   font-size: 11px;
   font-weight: 800;
   letter-spacing: 1.5px;
@@ -311,7 +311,7 @@
   align-items: center;
   gap: 9px;
   padding: 14px 21px;
-  background: #00aaa0;
+  background: #FF7802;
   color: white;
   text-decoration: none;
   border-radius: 4px;
@@ -367,9 +367,9 @@
 }
 
 .contact-form-status.success {
-  background: #e9f8f3;
-  color: #087f5b;
-  border: 1px solid #b7ead9;
+  background: #ECEFF5;
+  color: #DE6700;
+  border: 1px solid #C1CAE0;
 }
 
 .contact-form-status.error {

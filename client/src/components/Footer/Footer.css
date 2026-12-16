@@ -7,7 +7,7 @@
 
   width: 100%;
 
-  background: #063541;
+  background: #0C1E47;
 
   color: #ffffff;
 }
@@ -20,7 +20,7 @@
 .footer-main {
   padding: 38px 0 25px;
 
-  background: #063541;
+  background: #0C1E47;
 }
 
 
@@ -99,7 +99,7 @@
 
   margin: 0;
 
-  color: #a9c5cb;
+  color: #A5B2CF;
 
   font-size: 13px;
 
@@ -154,7 +154,7 @@
 
 .footer-link-columns a {
 
-  color: #a9c5cb;
+  color: #A5B2CF;
 
   font-size: 13px;
 
@@ -170,7 +170,7 @@
 
 .footer-link-columns a:hover {
 
-  color: #00aaa6;
+  color: #FF7802;
 
   transform: translateX(3px);
 }
@@ -198,7 +198,7 @@
 
   margin-bottom: 11px;
 
-  color: #a9c5cb;
+  color: #A5B2CF;
 
   font-size: 13px;
 
@@ -215,7 +215,7 @@
 
   flex-shrink: 0;
 
-  color: #00aaa6;
+  color: #FF7802;
 
   font-size: 14px;
 }
@@ -236,7 +236,7 @@
 
   justify-content: center;
 
-  color: #00aaa6;
+  color: #FF7802;
 
   font-size: 11px;
 }
@@ -250,7 +250,7 @@
 
   width: 100%;
 
-  background: #052f39;
+  background: #0B1A3F;
 
   border-top:
     1px solid
@@ -305,9 +305,9 @@
 
   border-radius: 6px;
 
-  background: #123f52;
+  background: #1B2E5B;
 
-  color: #a9c5cb;
+  color: #A5B2CF;
 
   font-size: 14px;
 
@@ -322,7 +322,7 @@
 
 .footer-bottom-social a:hover {
 
-  background: #00aaa6;
+  background: #FF7802;
 
   color: #ffffff;
 
@@ -338,7 +338,7 @@
 
   text-align: center;
 
-  color: #8eafb6;
+  color: #8697BE;
 
   font-size: 12px;
 
@@ -366,7 +366,7 @@
 
 .footer-legal a {
 
-  color: #8eafb6;
+  color: #8697BE;
 
   font-size: 12px;
 
@@ -382,7 +382,7 @@
 
 
 .footer-legal a:hover {
-  color: #00aaa6;
+  color: #FF7802;
 }
 
 

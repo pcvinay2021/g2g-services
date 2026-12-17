@@ -1,42 +1,15 @@
 import "./TrustedBrands.css";
 
-/*
-  Brand logos (optional):
-  Put a logo file in  src/assets/brands/  named after the brand in lowercase
-  with no spaces, for example:  bose.png   cpplus.svg   grandstream.webp
-  If a logo exists it is shown automatically; otherwise the brand name is shown.
-*/
-const logoFiles = import.meta.glob(
-  "../../assets/brands/*.{png,svg,webp,jpg,jpeg}",
-  { eager: true, import: "default" }
-);
-
-const logoFor = (name) => {
-  const slug = name.toLowerCase().replace(/[^a-z0-9]/g, "");
-  const key = Object.keys(logoFiles).find((path) => {
-    const file = path.split("/").pop().replace(/\.[^.]+$/, "");
-    return file.toLowerCase() === slug;
-  });
-  return key ? logoFiles[key] : null;
-};
-
 function TrustedBrands() {
   const brands = [
-    "BOSE",
-    "CISCO",
     "CP PLUS",
+    "HIKVISION",
+    "CISCO",
     "DELL",
-    "DORMA",
-    "FAAC",
-    "GRANDSTREAM",
-    "HOPE",
     "HP",
-    "MATRIX",
-    "PEOPLELINK",
-    "REALTIME",
-    "SMARTNODE",
-    "SYNTEL",
+    "FAAC",
     "TIMEWATCH",
+    "APC"
   ];
 
   return (
@@ -67,23 +40,16 @@ function TrustedBrands() {
 
         <div className="g2g-brands-list">
 
-          {brands.map((brand) => {
-            const logo = logoFor(brand);
+          {brands.map((brand, index) => (
 
-            return (
-              <div
-                className="g2g-brand-item"
-                key={brand}
-                title={brand}
-              >
-                {logo ? (
-                  <img src={logo} alt={brand} loading="lazy" />
-                ) : (
-                  brand
-                )}
-              </div>
-            );
-          })}
+            <div
+              className="g2g-brand-item"
+              key={index}
+            >
+              {brand}
+            </div>
+
+          ))}
 
         </div>
 

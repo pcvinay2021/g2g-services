@@ -6,13 +6,27 @@ import "./TrustedBrands.css";
   with no spaces, for example:  bose.png   cpplus.svg   grandstream.webp
   If a logo exists it is shown automatically; otherwise the brand name is shown.
 */
+
+/*
+  SHOW_LOGOS = true  -> shows the logo where a file exists
+  SHOW_LOGOS = false -> shows clean brand names for every brand
+  Keep it false until every logo file is a full, uncropped logo,
+  so that all the boxes look the same.
+*/
+const SHOW_LOGOS = false;
+
+// brand name -> alternate file name (only if the file is named differently)
+const fileAlias = { grandstream: "grandstrem" };
+
 const logoFiles = import.meta.glob(
-  "../../assets/brands/*.{png,svg,webp,jpg,jpeg}",
+  "../../assets/brands/*.{png,svg,webp,jpg,jpeg,jfif,gif,avif}",
   { eager: true, import: "default" }
 );
 
 const logoFor = (name) => {
-  const slug = name.toLowerCase().replace(/[^a-z0-9]/g, "");
+  if (!SHOW_LOGOS) return null;
+  const base = name.toLowerCase().replace(/[^a-z0-9]/g, "");
+  const slug = fileAlias[base] || base;
   const key = Object.keys(logoFiles).find((path) => {
     const file = path.split("/").pop().replace(/\.[^.]+$/, "");
     return file.toLowerCase() === slug;

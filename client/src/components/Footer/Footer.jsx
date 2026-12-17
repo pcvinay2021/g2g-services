@@ -16,7 +16,7 @@ import {
 import { Link } from "react-router-dom";
 import { useEffect, useState } from "react";
 
-import footerLogo from "../../assets/logo/g2g-logo-footer.png";
+import footerLogo from "../../assets/logo/g2g-logo-footer-light.png";
 
 
 function Footer() {
@@ -256,6 +256,14 @@ function Footer() {
                   Servers
                 </Link>
 
+                <Link to="/services">
+                  EPABX / Intercom
+                </Link>
+
+                <Link to="/services">
+                  DFMD & HHMD
+                </Link>
+
               </div>
 
 
@@ -274,7 +282,15 @@ function Footer() {
                 </Link>
 
                 <Link to="/services">
-                  Automation
+                  Home Automation
+                </Link>
+
+                <Link to="/services">
+                  PA System
+                </Link>
+
+                <Link to="/services">
+                  Video Conferencing
                 </Link>
 
               </div>

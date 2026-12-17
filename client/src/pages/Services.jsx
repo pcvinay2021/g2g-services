@@ -12,6 +12,10 @@ import {
   FaPhoneAlt,
   FaArrowRight,
   FaCheckCircle,
+  FaUserShield,
+  FaBullhorn,
+  FaHeadset,
+  FaHome,
 } from "react-icons/fa";
 
 import { Link } from "react-router-dom";
@@ -103,6 +107,54 @@ function Services() {
       ],
     },
     {
+      icon: <FaUserShield />,
+      title: "DFMD & HHMD Metal Detectors",
+      description:
+        "Door frame and hand held metal detectors for quick, reliable entry screening at offices, institutions, events and public places.",
+      points: [
+        "Door Frame Detectors (DFMD)",
+        "Hand Held Detectors (HHMD)",
+        "Entry Screening Solutions",
+        "Installation & Support",
+      ],
+    },
+    {
+      icon: <FaBullhorn />,
+      title: "PA System & Audio Solutions",
+      description:
+        "Public address and background music systems for clear announcements across offices, schools, campuses and halls.",
+      points: [
+        "Public Address (PA) Systems",
+        "Background Music Systems",
+        "Speakers & Amplifiers",
+        "Installation & Support",
+      ],
+    },
+    {
+      icon: <FaHeadset />,
+      title: "Video Conferencing Solutions",
+      description:
+        "Video and audio conferencing setups for meeting rooms and boardrooms, so teams and clients can connect without travel.",
+      points: [
+        "Meeting Room Setups",
+        "Video Conferencing Systems",
+        "Audio Conferencing",
+        "Installation & Support",
+      ],
+    },
+    {
+      icon: <FaHome />,
+      title: "Home Automation",
+      description:
+        "Smart home solutions to control lights, appliances and security from your phone, for added comfort and convenience at home.",
+      points: [
+        "Smart Lighting Control",
+        "Appliance Control",
+        "Mobile App Control",
+        "Installation & Support",
+      ],
+    },
+    {
       icon: <FaTools />,
       title: "AMC, Repair & Technical Support",
       description:
@@ -135,7 +187,8 @@ function Services() {
             <p>
               G2G Services provides professional IT support, networking, CCTV
               installation, biometric, access control, server, EPABX,
-              intercom, boom barrier and security solutions for businesses,
+              intercom, boom barrier, DFMD, HHMD, PA system, video conferencing,
+              home automation and security solutions for businesses,
               institutions and organizations in Prayagraj (Allahabad) and
               across India.
             </p>
@@ -367,7 +420,8 @@ function Services() {
 
             <p>
               Contact G2G Services for IT support, CCTV installation,
-              networking, biometric, access control, EPABX, intercom, server,
+              networking, biometric, access control, EPABX, intercom, DFMD, HHMD,
+              PA system, video conferencing, home automation, server,
               security and AMC requirements in Prayagraj and beyond.
             </p>
           </div>

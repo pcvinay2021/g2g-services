@@ -89,6 +89,7 @@ function TrustedBrands() {
                 className="g2g-brand-item"
                 key={brand}
                 title={brand}
+                data-initial={brand.charAt(0)}
               >
                 {logo ? (
                   <img src={logo} alt={brand} loading="lazy" />

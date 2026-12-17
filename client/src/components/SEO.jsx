@@ -22,7 +22,7 @@ const pages = {
     title:
       "IT, Biometric, Access Control & Security Services in Prayagraj | G2G Services",
     description:
-      "Explore G2G Services for biometric attendance, access control, boom barriers, EPABX, intercom, video conferencing, audio conferencing, CCTV, networking, server and IT infrastructure services in Prayagraj.",
+      "Explore G2G Services for biometric attendance, access control, boom barriers, EPABX, intercom, DFMD, HHMD, PA system, home automation, video conferencing, audio conferencing, CCTV, networking, server and IT infrastructure services in Prayagraj.",
   },
 
   "/products": {
@@ -201,6 +201,9 @@ function SEO() {
         "Audio Conferencing",
         "EPABX Installation",
         "Intercom Installation",
+        "DFMD and HHMD Metal Detectors",
+        "PA System Installation",
+        "Home Automation",
         "CCTV Surveillance",
         "Networking Services",
         "IT Infrastructure Services",

@@ -334,7 +334,8 @@ function Footer() {
 
 
             <a
-              href="https://www.google.com/maps/search/?api=1&query=India"
+              className="footer-address"
+              href="https://www.google.com/maps/search/?api=1&query=50%2F253%2C+Sanskar+Colony%2C+Uttari+Dharmshala%2C+New+Jhunsi%2C+Prayagraj+211019"
               target="_blank"
               rel="noreferrer"
             >
@@ -344,7 +345,11 @@ function Footer() {
               </span>
 
               <span>
-                India
+                50/253, Sanskar Colony,
+                <br />
+                Uttari Dharmshala, New Jhunsi,
+                <br />
+                Prayagraj - 211019
               </span>
 
             </a>

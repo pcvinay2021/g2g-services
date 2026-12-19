@@ -213,10 +213,13 @@ function Contact() {
 
               <span>LOCATION</span>
 
-              <h3>India</h3>
+              <h3 className="contact-address">
+                50/253, Sanskar Colony, Uttari Dharmshala,
+                New Jhunsi, Prayagraj - 211019
+              </h3>
 
               <a
-                href="https://www.google.com/maps/search/?api=1&query=India"
+                href="https://www.google.com/maps/search/?api=1&query=50%2F253%2C+Sanskar+Colony%2C+Uttari+Dharmshala%2C+New+Jhunsi%2C+Prayagraj+211019"
                 target="_blank"
                 rel="noreferrer"
               >

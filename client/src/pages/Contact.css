@@ -163,6 +163,12 @@
   font-size: 18px;
 }
 
+.contact-info-card h3.contact-address {
+  font-size: 14.5px;
+  line-height: 1.55;
+  margin: 10px 0 16px;
+}
+
 .contact-info-card a {
   display: inline-flex;
   align-items: center;

@@ -61,7 +61,7 @@ function TrustedBrands() {
         <div className="g2g-brands-heading">
 
           <span className="g2g-section-label">
-            TRUSTED TECHNOLOGY PARTNERS
+            BRANDS WE WORK WITH
           </span>
 
           <h2>

@@ -211,6 +211,19 @@
 }
 
 
+.footer-contact a.footer-address {
+
+  align-items: flex-start;
+
+  line-height: 1.55;
+}
+
+.footer-contact a.footer-address .footer-location-icon {
+
+  margin-top: 2px;
+}
+
+
 .footer-contact a svg {
 
   flex-shrink: 0;
